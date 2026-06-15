@@ -215,7 +215,8 @@ int isAsciiDigit(int x) {
  *   Rating: 3
  */
 int conditional(int x, int y, int z) {
-  return 2;
+  int m_x=(~(!!x))+1;//all 1
+  return (m_x & y)|(~m_x & z);
 }
 /* 
  * isLessOrEqual - if x <= y  then return 1, else return 0 
@@ -225,7 +226,10 @@ int conditional(int x, int y, int z) {
  *   Rating: 3
  */
 int isLessOrEqual(int x, int y) {
-  return 2;
+  int sx=x>>31;
+  int sy=x>>31;
+  int samesign=!(sx^sy);
+  return (sx&!sy)|(samesign&(!((y+(~x+1))>>31)));
 }
 //4
 /* 
