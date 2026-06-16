@@ -257,7 +257,27 @@ int logicalNeg(int x) {
  *  Rating: 4
  */
 int howManyBits(int x) {
-  return 0;
+  int sign=x>>31;
+  int bit16,bit8,bit4,bit2,bit1,bits;
+  x=x^sign;
+  bit16=(!!(x>>16))<<4;
+  x=x>>bit16;
+
+  bit8=(!!(x>>8))<<3;
+  x=x>>bit8;
+
+  bit4=(!!(x>>4))<<2;
+  x=x>>bit8;
+
+  bit2=(!!(x>>2))<<1;
+  x=x>>bit2;
+
+  bit1=(!!(x>>1))<<0;
+  x=x>>bit1;
+
+  bits=x;
+
+  return bit16+bit8+bit4+bit2+bit1+bits;
 }
 //float
 /* 
