@@ -7,6 +7,6 @@ int div16(int x){
 int main(){
     
     printf("hello\n");
-    printf("%f\n",div16(-6));
+    printf("%d\n",div16(-6));
     return 0;
 }
