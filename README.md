@@ -1,5 +1,7 @@
 # CSAPP Labs and Exercises
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 This repository contains my code and notes for learning **Computer Systems: A Programmer's Perspective (CSAPP)**, including lab assignments and selected course exercises.
 
 ## Overview
@@ -109,3 +111,7 @@ If you are also taking CSAPP or a similar course, please follow your course's ac
 * *Computer Systems: A Programmer's Perspective*
 * CSAPP official lab materials
 * CMU 15-213 course materials
+
+## License
+
+Original material that the repository authors have the right to license is available under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE). Third-party code, data, assets and materials retain their original terms. The `labs/` directory, including official CSAPP handouts, starter code and binaries, is expressly excluded.
